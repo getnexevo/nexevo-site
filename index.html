@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexevo</title>
+<meta name="description" content="Nexevo — early-stage software for regulated professional work. Based in the Greater Toronto Area.">
+
+<!-- Open Graph (so a link pasted in email/Slack looks real) -->
+<meta property="og:title" content="Nexevo">
+<meta property="og:description" content="Early-stage software for regulated professional work. Greater Toronto Area.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getnexevo.com">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 420'><path d='M95 325 L175 95' fill='none' stroke='%2306B6D4' stroke-width='64' stroke-linecap='round'/><path d='M205.2 84.5 L299.8 356.4 A80 80 0 0 1 213.6 303.4 L144.8 105.5 Z' fill='%2306B6D4'/><path d='M205.2 63.6 A80 80 0 0 1 291.4 116.6 L360.2 314.5 L299.8 335.5 Z' fill='%237C3AED'/><path d='M330 325 L410 96' fill='none' stroke='%237C3AED' stroke-width='64' stroke-linecap='round'/><path d='M454.1 37.2 L454.1 120.3 Q431.8 85.2 352.7 85.4 Z' fill='%237C3AED'/></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#0F172A;
+    --cyan:#06B6D4;
+    --purple:#7C3AED;
+    --cyan-lit:#22D3EE;
+    --purple-lit:#A78BFA;
+    --text:#E2E8F0;
+    --muted:#94A3B8;
+    --dim:#64748B;
+    --grad:linear-gradient(100deg,var(--cyan),var(--purple));
+    --font:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  }
+
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+
+  body{
+    font-family:var(--font);
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+    background:
+      radial-gradient(90% 90% at 8% -5%,rgba(6,182,212,.15),transparent 45%),
+      radial-gradient(90% 90% at 95% 105%,rgba(124,58,237,.22),transparent 50%),
+      var(--ink);
+    min-height:100%;
+    display:flex;flex-direction:column;
+    padding:32px 24px;
+  }
+
+  main{
+    flex:1;
+    display:flex;flex-direction:column;justify-content:center;
+    max-width:560px;margin:0 auto;width:100%;
+  }
+
+  .lockup{display:flex;align-items:center;gap:14px}
+  .mark{height:56px;width:auto;display:block}
+  .wordmark{font-weight:800;font-size:38px;letter-spacing:-.02em;color:#fff;line-height:1}
+  .wordmark .evo{
+    background:linear-gradient(100deg,var(--cyan-lit),var(--purple-lit));
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:var(--purple-lit);
+  }
+
+  .rule{height:2px;width:44px;background:var(--grad);border-radius:2px;margin:30px 0 26px}
+
+  p{margin:0 0 18px;font-size:17px;line-height:1.65;color:var(--muted);max-width:46ch}
+  p.lead{color:var(--text);font-size:18px}
+  p strong{color:#fff;font-weight:600}
+
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    font-weight:600;font-size:15px;text-decoration:none;color:#fff;
+    background:var(--grad);border-radius:10px;padding:12px 20px;
+    transition:filter .15s,transform .15s;
+  }
+  .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+  .btn:focus-visible{outline:2px solid var(--cyan-lit);outline-offset:3px}
+
+  .alt{
+    font-weight:500;font-size:15px;color:var(--muted);text-decoration:none;
+    border-bottom:1px solid rgba(148,163,184,.3);padding-bottom:1px;
+    transition:color .15s,border-color .15s;
+  }
+  .alt:hover{color:#fff;border-color:var(--purple-lit)}
+  .alt:focus-visible{outline:2px solid var(--cyan-lit);outline-offset:3px;border-radius:2px}
+
+  footer{
+    max-width:560px;margin:0 auto;width:100%;
+    padding-top:40px;
+    font-size:13px;color:var(--dim);
+    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  }
+
+  /* entrance — one quiet orchestrated moment, nothing scattered */
+  .reveal{opacity:0;transform:translateY(12px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+  .d1{animation-delay:.05s}
+  .d2{animation-delay:.18s}
+  .d3{animation-delay:.30s}
+  .d4{animation-delay:.42s}
+  .d5{animation-delay:.54s}
+  @keyframes rise{to{opacity:1;transform:translateY(0)}}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{animation:none;opacity:1;transform:none}
+    .btn:hover{transform:none}
+  }
+
+  @media (max-width:520px){
+    .mark{height:44px}
+    .wordmark{font-size:31px}
+    p{font-size:16px}
+    p.lead{font-size:17px}
+    footer{flex-direction:column;gap:6px}
+  }
+</style>
+</head>
+<body>
+
+  <main>
+
+    <div class="lockup reveal d1">
+      <svg class="mark" viewBox="0 0 520 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Nexevo">
+        <defs>
+          <linearGradient id="gA" x1="95" y1="325" x2="235" y2="95" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#06B6D4"/><stop offset="100%" stop-color="#06B6D4"/>
+          </linearGradient>
+          <linearGradient id="gV" x1="265" y1="95" x2="425" y2="325" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#7C3AED"/>
+          </linearGradient>
+        </defs>
+        <path d="M95 325 L175 95" fill="none" stroke="url(#gA)" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M205.2 84.5 L299.8 356.4 A80 80 0 0 1 213.6 303.4 L144.8 105.5 Z" fill="url(#gA)"/>
+        <path d="M205.2 63.6 A80 80 0 0 1 291.4 116.6 L360.2 314.5 L299.8 335.5 Z" fill="url(#gV)"/>
+        <path d="M330 325 L410 96" fill="none" stroke="url(#gV)" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M454.1 37.2 L454.1 120.3 Q431.8 85.2 352.7 85.4 Z" fill="url(#gV)"/>
+      </svg>
+      <span class="wordmark">Nex<span class="evo">evo</span></span>
+    </div>
+
+    <div class="rule reveal d2"></div>
+
+    <p class="lead reveal d3">
+      Nexevo builds software for regulated professional work, starting with healthcare.
+      We're based in the Greater Toronto Area.
+    </p>
+
+    <p class="reveal d4">
+      Right now we're talking with <strong>family physicians, clinic staff, and specialists</strong>
+      about how referrals and day-to-day clinic workflows actually work today — what's slow,
+      what gets lost, and what nobody owns.
+    </p>
+
+    <p class="reveal d4">
+      If that's your world, we'd like to hear from you.
+    </p>
+
+    <div class="cta reveal d5">
+      <a class="btn" href="mailto:nagi@getnexevo.com">Get in touch</a>
+      <a class="alt" href="mailto:nagi@getnexevo.com">nagi@getnexevo.com</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Nexevo</span>
+    <span>Greater Toronto Area, Canada</span>
+  </footer>
+
+</body>
+</html>
