@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nexevo</title>
-<meta name="description" content="Nexevo — early-stage software for regulated professional work. Based in the Greater Toronto Area.">
+<title>Nexevo | Simple software for churches and regulated work</title>
+<meta name="description" content="Nexevo builds simple software for churches, with a staff website and a member app, and is expanding to healthcare and other regulated professions. Based in the Greater Toronto Area.">
 
 <!-- Open Graph (so a link pasted in email/Slack looks real) -->
 <meta property="og:title" content="Nexevo">
-<meta property="og:description" content="Early-stage software for regulated professional work. Greater Toronto Area.">
+<meta property="og:description" content="Simple software for churches today. Healthcare and other regulated professions next. Greater Toronto Area.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://getnexevo.com">
 
@@ -51,7 +51,8 @@
   main{
     flex:1;
     display:flex;flex-direction:column;justify-content:center;
-    max-width:560px;margin:0 auto;width:100%;
+    max-width:600px;margin:0 auto;width:100%;
+    padding:24px 0;
   }
 
   .lockup{display:flex;align-items:center;gap:14px}
@@ -65,9 +66,26 @@
 
   .rule{height:2px;width:44px;background:var(--grad);border-radius:2px;margin:30px 0 26px}
 
-  p{margin:0 0 18px;font-size:17px;line-height:1.65;color:var(--muted);max-width:46ch}
+  p{margin:0 0 18px;font-size:17px;line-height:1.65;color:var(--muted);max-width:50ch}
   p.lead{color:var(--text);font-size:18px}
   p strong{color:#fff;font-weight:600}
+
+  h2{
+    margin:30px 0 14px;
+    font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--cyan-lit);
+  }
+
+  .points{list-style:none;margin:0 0 18px;padding:0;max-width:52ch}
+  .points li{
+    position:relative;padding-left:22px;margin:0 0 12px;
+    font-size:16px;line-height:1.6;color:var(--muted);
+  }
+  .points li::before{
+    content:"";position:absolute;left:0;top:.62em;
+    width:8px;height:8px;border-radius:50%;background:var(--grad);
+  }
+  .points li strong{color:#fff;font-weight:600}
 
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;align-items:center}
   .btn{
@@ -79,6 +97,13 @@
   .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
   .btn:focus-visible{outline:2px solid var(--cyan-lit);outline-offset:3px}
 
+  .btn.ghost{
+    background:transparent;color:var(--text);
+    border:1px solid rgba(148,163,184,.4);
+    padding:11px 19px;
+  }
+  .btn.ghost:hover{border-color:var(--purple-lit);color:#fff;filter:none}
+
   .alt{
     font-weight:500;font-size:15px;color:var(--muted);text-decoration:none;
     border-bottom:1px solid rgba(148,163,184,.3);padding-bottom:1px;
@@ -87,20 +112,23 @@
   .alt:hover{color:#fff;border-color:var(--purple-lit)}
   .alt:focus-visible{outline:2px solid var(--cyan-lit);outline-offset:3px;border-radius:2px}
 
+  .note{margin:14px 0 0;font-size:13px;color:var(--dim);max-width:60ch}
+
   footer{
-    max-width:560px;margin:0 auto;width:100%;
+    max-width:600px;margin:0 auto;width:100%;
     padding-top:40px;
     font-size:13px;color:var(--dim);
     display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   }
 
-  /* entrance — one quiet orchestrated moment, nothing scattered */
+  /* entrance: one quiet orchestrated moment, nothing scattered */
   .reveal{opacity:0;transform:translateY(12px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
   .d1{animation-delay:.05s}
   .d2{animation-delay:.18s}
   .d3{animation-delay:.30s}
   .d4{animation-delay:.42s}
   .d5{animation-delay:.54s}
+  .d6{animation-delay:.66s}
   @keyframes rise{to{opacity:1;transform:translateY(0)}}
   @media (prefers-reduced-motion:reduce){
     .reveal{animation:none;opacity:1;transform:none}
@@ -112,6 +140,7 @@
     .wordmark{font-size:31px}
     p{font-size:16px}
     p.lead{font-size:17px}
+    .points li{font-size:15px}
     footer{flex-direction:column;gap:6px}
   }
 </style>
@@ -142,24 +171,43 @@
     <div class="rule reveal d2"></div>
 
     <p class="lead reveal d3">
-      Nexevo builds software for regulated professional work, starting with healthcare.
+      Nexevo builds simple software that runs the day-to-day work of an organization,
+      <strong>starting with churches</strong>. Healthcare and other regulated professions come next.
       We're based in the Greater Toronto Area.
     </p>
 
-    <p class="reveal d4">
-      Right now we're talking with <strong>family physicians, clinic staff, and specialists</strong>
-      about how referrals and day-to-day clinic workflows actually work today — what's slow,
-      what gets lost, and what nobody owns.
+    <h2 class="reveal d4">For churches</h2>
+
+    <ul class="points reveal d4">
+      <li><strong>A staff website and a member app.</strong> Clergy and office staff manage the church in one place, and members stay connected from their phones.</li>
+      <li><strong>Members and households.</strong> Keep each family's details together in one place, and let people join and follow your church before they are approved as members.</li>
+      <li><strong>Events and sign-ups.</strong> Publish events, take sign-ups, and check people in at the door.</li>
+      <li><strong>Online giving.</strong> Members give from the app, and gifts go to your church's own payment account.</li>
+      <li><strong>Appointments.</strong> Members book confessions, house visits and meetings with a priest, within the days and times he sets.</li>
+      <li><strong>Announcements and notifications.</strong> Share news publicly or with members, and reach people through app notifications instead of a flood of email.</li>
+      <li><strong>Your language.</strong> Available in English, French and Spanish, with a look you can match to your church.</li>
+      <li><strong>Set up for you.</strong> We choose and configure the tools around Nexevo, such as accounts and calendars, so no one on your team has to be technical.</li>
+    </ul>
+
+    <h2 class="reveal d5">What's next</h2>
+
+    <p class="reveal d5">
+      The same approach applies to clinics and other regulated professions, where paper, fax and
+      legacy systems still slow people down. We're talking with <strong>family physicians, clinic
+      staff and specialists</strong> about how their workflows really run today.
     </p>
 
-    <p class="reveal d4">
-      If that's your world, we'd like to hear from you.
+    <p class="reveal d5">
+      If you serve a church, or work in one of those fields, we'd like to hear from you.
     </p>
 
-    <div class="cta reveal d5">
-      <a class="btn" href="mailto:nagi@getnexevo.com">Get in touch</a>
-      <a class="alt" href="mailto:nagi@getnexevo.com">nagi@getnexevo.com</a>
+    <div class="cta reveal d6">
+      <a class="btn" href="https://app.getnexevo.com">Try the demo</a>
+      <a class="btn ghost" href="mailto:contact@getnexevo.com">Get in touch</a>
+      <a class="alt" href="mailto:contact@getnexevo.com">contact@getnexevo.com</a>
     </div>
+
+    <p class="note reveal d6">The demo uses sample data only.</p>
 
   </main>
 
